@@ -19,7 +19,7 @@ https://gqfktgknxmguhxgkajat.supabase.co/rest/v1/persons?count&and=(death.is.nul
 ### Persons
 * Alive
 * Dead
-`
+
 create or replace procedure persons( \
    dead int, \
    alive int \
@@ -30,8 +30,7 @@ begin \
   SELECT \
     sum(1) FILTER (WHERE death IS NOT NULL) AS dead, \
     sum(1) FILTER (WHERE death IS NULL) AS alive \
-    FROM <br>
-    persons <br>
-    commit; <br>
+    FROM \
+    persons \
+    commit; \
 end;$$
-`
