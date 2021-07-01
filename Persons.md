@@ -28,7 +28,7 @@ BEGIN \
 &nbsp;  RETURN QUERY \
 &nbsp;  SELECT \
 &nbsp;  SUM(1) FILTER (WHERE death IS NULL) AS alive, \
-&nbsp;  SUM(1) FILTER (WHERE death IS NOT NULL) AS dead, \
+&nbsp;  SUM(1) FILTER (WHERE death IS NOT NULL) AS dead \
 &nbsp;  FROM persons; \
 END \
 $$ LANGUAGE plpgsql;
