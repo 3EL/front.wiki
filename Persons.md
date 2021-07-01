@@ -21,16 +21,16 @@ https://gqfktgknxmguhxgkajat.supabase.co/rest/v1/persons?count&and=(death.is.nul
 * Dead
 
 create or replace procedure persons( \
-   dead int, \
-   alive int \
+&nbsp; dead int, \
+&nbsp; alive int \
 ) \
 language plpgsql \
 as $$ \
 begin \
-  SELECT \
-    sum(1) FILTER (WHERE death IS NOT NULL) AS dead, \
-    sum(1) FILTER (WHERE death IS NULL) AS alive \
-    FROM \
-    persons \
-    commit; \
+&nbsp; SELECT \
+&nbsp; sum(1) FILTER (WHERE death IS NOT NULL) AS dead, \
+&nbsp; sum(1) FILTER (WHERE death IS NULL) AS alive \
+&nbsp; FROM \
+&nbsp; persons \
+&nbsp; commit; \
 end;$$
