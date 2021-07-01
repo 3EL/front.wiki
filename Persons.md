@@ -22,14 +22,13 @@ https://gqfktgknxmguhxgkajat.supabase.co/rest/v1/persons?count&and=(death.is.nul
 * Alive
 * Dead
 
-create or replace procedure persons(dead int, alive int) \
-language plpgsql \
-as $$ \
-begin \
-&nbsp; SELECT \
-&nbsp; sum(1) FILTER (WHERE death IS NOT NULL) AS dead, \
-&nbsp; sum(1) FILTER (WHERE death IS NULL) AS alive \
-&nbsp; FROM \
-&nbsp; persons \
-&nbsp; commit; \
-end;$$
+CREATE OR REPLACE FUNCTION persons() \
+RETURNS TABLE(dead bigint, alive bigint) AS $$ \
+BEGIN
+  RETURN QUERY 
+  SELECT
+  SUM(1) FILTER (WHERE death IS NOT NULL) AS dead,
+  SUM(1) FILTER (WHERE death IS NULL) AS alive
+  FROM persons;
+END
+$$ LANGUAGE plpgsql;
