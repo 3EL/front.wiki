@@ -20,10 +20,7 @@ https://gqfktgknxmguhxgkajat.supabase.co/rest/v1/persons?count&and=(death.is.nul
 * Alive
 * Dead
 
-create or replace procedure persons( \
-&nbsp; dead int, \
-&nbsp; alive int \
-) \
+create or replace procedure persons(dead int, alive int) \
 language plpgsql \
 as $$ \
 begin \
