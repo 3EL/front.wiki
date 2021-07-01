@@ -16,7 +16,7 @@ https://gqfktgknxmguhxgkajat.supabase.co/rest/v1/persons?count&and=(death.not.is
 https://gqfktgknxmguhxgkajat.supabase.co/rest/v1/persons?count&and=(death.is.null)
 
 ## Stored Procedures
-`create or replace procedure persons(
+create or replace procedure persons(
    dead int,
    alive int
 )
@@ -29,4 +29,4 @@ begin
     FROM
     persons
     commit;
-end;$$`
+end;$$
