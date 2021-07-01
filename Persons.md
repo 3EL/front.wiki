@@ -16,17 +16,22 @@ https://gqfktgknxmguhxgkajat.supabase.co/rest/v1/persons?count&and=(death.not.is
 https://gqfktgknxmguhxgkajat.supabase.co/rest/v1/persons?count&and=(death.is.null)
 
 ## Stored Procedures
-create or replace procedure persons(
-   dead int,
-   alive int
-)
-language plpgsql    
-as $$
-begin
-  SELECT
-    sum(1) FILTER (WHERE death IS NOT NULL) AS dead,
-    sum(1) FILTER (WHERE death IS NULL) AS alive
-    FROM
-    persons
-    commit;
+### Persons
+* Alive
+* Dead
+`
+create or replace procedure persons( \
+   dead int, \
+   alive int \
+) \
+language plpgsql \
+as $$ \
+begin \
+  SELECT \
+    sum(1) FILTER (WHERE death IS NOT NULL) AS dead, \
+    sum(1) FILTER (WHERE death IS NULL) AS alive \
+    FROM \
+    persons \
+    commit; \
 end;$$
+`
