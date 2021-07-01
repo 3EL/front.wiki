@@ -30,8 +30,8 @@ begin \
   SELECT \
     sum(1) FILTER (WHERE death IS NOT NULL) AS dead, \
     sum(1) FILTER (WHERE death IS NULL) AS alive \
-    FROM \
-    persons \
-    commit; \
+    FROM <br>
+    persons <br>
+    commit; <br>
 end;$$
 `
