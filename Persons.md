@@ -24,11 +24,11 @@ https://gqfktgknxmguhxgkajat.supabase.co/rest/v1/persons?count&and=(death.is.nul
 
 CREATE OR REPLACE FUNCTION persons() \
 RETURNS TABLE(dead bigint, alive bigint) AS $$ \
-BEGIN
-  RETURN QUERY 
-  SELECT
-  SUM(1) FILTER (WHERE death IS NOT NULL) AS dead,
-  SUM(1) FILTER (WHERE death IS NULL) AS alive
-  FROM persons;
-END
+BEGIN \
+&nbsp;  RETURN QUERY \
+&nbsp;  SELECT \
+&nbsp;  SUM(1) FILTER (WHERE death IS NOT NULL) AS dead, \
+&nbsp;  SUM(1) FILTER (WHERE death IS NULL) AS alive \
+&nbsp;  FROM persons; \
+END \
 $$ LANGUAGE plpgsql;
