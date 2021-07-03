@@ -1,10 +1,31 @@
-CREATE OR REPLACE FUNCTION words()
-RETURNS TABLE(surayt bigint, sureth bigint) AS $$
-BEGIN
-  RETURN QUERY
-  SELECT
-  SUM(1) FILTER (WHERE word->>tur IS NOT NULL) AS surayt,
-  SUM(1) FILTER (WHERE word->>aii IS NOT NULL) AS sureth
-  FROM words;
-END
+# Words
+https://gqfktgknxmguhxgkajat.supabase.co/rest/v1/words
+
+**API Key:**
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiIsImlhdCI6MTYyMTc4OTE1OCwiZXhwIjoxOTM3MzY1MTU4fQ.AhcMTJs8FwpE-CL_TvxGyQuo8E4PUjHhQ_qOshlv6BU
+
+## Policies
+
+`create policy "Public words are viewable by everyone."
+on words for select using (true);`
+
+## Queries
+
+### All words
+https://fepmwokzjfhuyhyggktb.supabase.co/rest/v1/words
+
+## Stored Procedures
+### Words
+* Surayt
+* Sureth
+
+CREATE OR REPLACE FUNCTION words() \
+RETURNS TABLE(surayt bigint, sureth bigint) AS $$ \
+BEGIN \
+&nbsp;  RETURN QUERY \
+&nbsp;  SELECT \
+&nbsp;  SUM(1) FILTER (WHERE word->>tur IS NOT NULL) AS surayt, \
+&nbsp;  SUM(1) FILTER (WHERE word->>aii IS NOT NULL) AS sureth \
+&nbsp;  FROM words; \
+END \
 $$ LANGUAGE plpgsql;
