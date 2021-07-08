@@ -1,5 +1,5 @@
 # Buildings
-**URL:***
+**URL:**
 https://gqfktgknxmguhxgkajat.supabase.co
 
 **API Key:**
