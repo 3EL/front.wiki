@@ -1,21 +1,24 @@
+# Buildings
+
+## API
 **URL:**
 https://gqfktgknxmguhxgkajat.supabase.co
 
-**API Key:**
+**Key:**
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiIsImlhdCI6MTYyMDc2MTg0NCwiZXhwIjoxOTM2MzM3ODQ0fQ.xEa_GuNypFdHSdQVLCd0beoL_v8jhWKjSTypX6kn-sg
 
-# Policies
+## Policies
 
 `create policy "Public buildings are viewable by everyone."
 on buildings for select using (true);`
 
-# Queries
+## Queries
 
 ### All buildings
 https://gqfktgknxmguhxgkajat.supabase.co/rest/v1/buildings
 
-## Stored Procedures
-### Buildings
+### Stored Procedures
+#### Buildings
 * Churches
 * Schools
 
