@@ -18,9 +18,10 @@ on buildings for select using (true);`
 https://gqfktgknxmguhxgkajat.supabase.co/rest/v1/buildings
 
 ## Stored Procedures
-https://gqfktgknxmguhxgkajat.supabase.co/rest/v1/rpc/buildings
 
 ### Buildings
+https://gqfktgknxmguhxgkajat.supabase.co/rest/v1/rpc/buildings
+
 * Churches
 * Schools
 
