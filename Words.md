@@ -18,16 +18,20 @@ https://fepmwokzjfhuyhyggktb.supabase.co/rest/v1/words
 https://fepmwokzjfhuyhyggktb.supabase.co/rest/v1/rpc/words
 
 ### Words
+* Suryoyo
+* Suryaya
 * Surayt
 * Sureth
 
 CREATE OR REPLACE FUNCTION words() \
-RETURNS TABLE(surayt bigint, sureth bigint) AS $$ \
+RETURNS TABLE(suryoyo bigint, suryaya bigint, surayt bigint, sureth bigint) AS $$ \
 BEGIN \
 &nbsp;  RETURN QUERY \
 &nbsp;  SELECT \
-&nbsp;  SUM(1) FILTER (WHERE word->>tru IS NOT NULL) AS surayt, \
-&nbsp;  SUM(1) FILTER (WHERE word->>aii IS NOT NULL) AS sureth \
+&nbsp;  SUM(1) FILTER (WHERE word->'syr' IS NOT NULL) AS suryoyo, \
+&nbsp;  SUM(1) FILTER (WHERE word->'syc' IS NOT NULL) AS suryaya \
+&nbsp;  SUM(1) FILTER (WHERE word->'syt' IS NOT NULL) AS surayt \
+&nbsp;  SUM(1) FILTER (WHERE word->'syh' IS NOT NULL) AS sureth \
 &nbsp;  FROM words; \
 END \
 $$ LANGUAGE plpgsql;
