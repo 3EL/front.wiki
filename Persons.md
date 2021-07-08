@@ -22,6 +22,8 @@ https://gqfktgknxmguhxgkajat.supabase.co/rest/v1/persons?count&and=(death.is.nul
 
 ## Stored Procedures
 ### Persons
+https://gqfktgknxmguhxgkajat.supabase.co/rest/v1/rpc/persons
+
 * Alive
 * Dead
 
