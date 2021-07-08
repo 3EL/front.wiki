@@ -17,8 +17,8 @@ on buildings for select using (true);`
 ### All buildings
 https://gqfktgknxmguhxgkajat.supabase.co/rest/v1/buildings
 
-### Stored Procedures
-#### Buildings
+## Stored Procedures
+### Buildings
 * Churches
 * Schools
 
