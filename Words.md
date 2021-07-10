@@ -12,6 +12,9 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiIsImlhdCI6MTYyMTc4OTE1OCw
 `create policy "Public words are viewable by everyone."
 on words for select using (true);`
 
+## Index
+CREATE INDEX wordgin ON words USING gin (word);
+
 ## Queries
 
 ### All words
