@@ -47,4 +47,4 @@ OPTIONS (host 'db.snoulbshaqjnlgwfevpz.supabase.co', port '5432', dbname 'postgr
 
 CREATE USER MAPPING FOR local_user \
 SERVER x2 \
-OPTIONS (user 'foreign_user', password 'password'); \
+OPTIONS (user 'foreign_user', password 'password');
