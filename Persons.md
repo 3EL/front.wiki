@@ -49,8 +49,8 @@ CREATE USER MAPPING FOR local_user \
 SERVER x2 \
 OPTIONS (user 'foreign_user', password 'password');
 
-DROP FOREIGN TABLE foreign_countries;
-CREATE FOREIGN TABLE foreign_countries (
+DROP FOREIGN TABLE foreign_countries; \
+CREATE FOREIGN TABLE foreign_countries ( \
         id integer NOT NULL, \
         country json \
 ) \
