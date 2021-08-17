@@ -44,3 +44,7 @@ $$ LANGUAGE plpgsql;
 CREATE SERVER x2 \
 FOREIGN DATA WRAPPER postgres_fdw \
 OPTIONS (host 'db.snoulbshaqjnlgwfevpz.supabase.co', port '5432', dbname 'postgres');
+
+CREATE USER MAPPING FOR local_user \
+SERVER x2 \
+OPTIONS (user 'foreign_user', password 'password'); \
