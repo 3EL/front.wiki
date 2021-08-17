@@ -51,7 +51,7 @@ OPTIONS (user 'foreign_user', password 'password');
 
 DROP FOREIGN TABLE foreign_countries;
 CREATE FOREIGN TABLE foreign_countries (
-        country_code integer NOT NULL,
+        id integer NOT NULL,
         country json
 )
         SERVER x2
