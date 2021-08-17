@@ -51,8 +51,8 @@ OPTIONS (user 'foreign_user', password 'password');
 
 DROP FOREIGN TABLE foreign_countries;
 CREATE FOREIGN TABLE foreign_countries (
-        id integer NOT NULL,
-        country json
-)
-        SERVER x2
+        id integer NOT NULL, \
+        country json \
+) \
+        SERVER x2 \
         OPTIONS (schema_name 'public', table_name 'countries');
