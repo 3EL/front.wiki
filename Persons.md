@@ -37,3 +37,10 @@ BEGIN \
 &nbsp;  FROM persons; \
 END \
 $$ LANGUAGE plpgsql;
+
+## Foreign Data Wrappers
+
+### X2
+CREATE SERVER x2 \
+FOREIGN DATA WRAPPER postgres_fdw \
+OPTIONS (host 'db.snoulbshaqjnlgwfevpz.supabase.co', port '5432', dbname 'postgres');
