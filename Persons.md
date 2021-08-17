@@ -48,3 +48,11 @@ OPTIONS (host 'db.snoulbshaqjnlgwfevpz.supabase.co', port '5432', dbname 'postgr
 CREATE USER MAPPING FOR local_user \
 SERVER x2 \
 OPTIONS (user 'foreign_user', password 'password');
+
+DROP FOREIGN TABLE foreign_countries;
+CREATE FOREIGN TABLE foreign_countries (
+        country_code integer NOT NULL,
+        country json
+)
+        SERVER x2
+        OPTIONS (schema_name 'public', table_name 'countries');
