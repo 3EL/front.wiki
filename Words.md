@@ -22,6 +22,7 @@ https://fepmwokzjfhuyhyggktb.supabase.co/rest/v1/words
 
 ## Stored Procedures
 https://fepmwokzjfhuyhyggktb.supabase.co/rest/v1/rpc/words
+https://fepmwokzjfhuyhyggktb.supabase.co/rest/v1/rpc/word_random
 
 ### Words
 * Suryoyo
@@ -47,5 +48,5 @@ $$ LANGUAGE plpgsql;
 CREATE EXTENSION TSM_SYSTEM_ROWS; \
 
 CREATE OR REPLACE FUNCTION word_random() RETURNS SETOF words AS $$ \
-SELECT * FROM words tablesample system_rows(1); \
+&nbsp;  SELECT * FROM words tablesample system_rows(1); \
 $$ LANGUAGE sql;
