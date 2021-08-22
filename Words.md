@@ -41,3 +41,11 @@ BEGIN \
 &nbsp;  FROM words; \
 END \
 $$ LANGUAGE plpgsql;
+
+
+### Random Word
+CREATE EXTENSION TSM_SYSTEM_ROWS; \
+
+CREATE OR REPLACE FUNCTION word_random() returns int as $$ \
+  SELECT * FROM words tablesample system_rows(1); \
+$$ LANGUAGE sql;
