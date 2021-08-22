@@ -49,4 +49,8 @@ CREATE EXTENSION TSM_SYSTEM_ROWS; \
 
 CREATE OR REPLACE FUNCTION word_random() RETURNS SETOF words AS $$ \
 &nbsp;  SELECT * FROM words tablesample system_rows(1); \
-$$ LANGUAGE sql;
+$$ LANGUAGE SQL;
+
+CREATE OR REPLACE FUNCTION word_random() RETURNS SETOF words AS $$ \
+&nbsp;  SELECT * from words ORDER BY random() LIMIT 1; \
+$$ LANGUAGE SQL;
