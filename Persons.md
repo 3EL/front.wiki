@@ -12,6 +12,9 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiIsImlhdCI6MTYyMDc2MTg0NCw
 `create policy "Public persons are viewable by everyone."
 on persons for select using (true);`
 
+`create policy "Persons can update their own profile." on persons for
+    update using (auth.uid() = user_id);`
+
 ## Queries
 
 ### Living people
